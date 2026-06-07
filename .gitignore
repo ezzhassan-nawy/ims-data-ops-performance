@@ -1,0 +1,14 @@
+*.csv
+*.png
+.claude/
+dashboard_data.json
+embedded_data.txt
+embedded_data_v2.txt
+embedded_data_v3.txt
+embedded_data_v4.txt
+build_dashboard.py
+build_dashboard_v2.py
+build_dashboard_v3.py
+generate_data.py
+generate_data_v2.py
+generate_data_v3.py
